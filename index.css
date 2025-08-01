@@ -1,0 +1,51 @@
+
+.paleta-indice {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  ;
+  
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content:center;
+  align-items:center;
+  color: #0f0d0d;
+  margin: 0;
+  background: #687d99; /* Fondo suave opcional */
+}
+.color {
+  width: 400px;
+  margin-bottom: auto;
+  height: 50px;
+  border-radius: 6px;
+  align-items: center;
+  color: #0e0c0c;
+  display: flex;
+  justify-content: center;
+  border: 1px solid #ccc;
+  background-color: rgb(143, 38, 96);
+}
+.color1 { background: #64c12e; }
+.color2 { background: #488bc9; }
+.color3 { background: #f4453f; }
+.color4 { background: #566573; }
+
+.autor {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #091e38;
+  font-weight: bold;
+}
+.CORREO {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #110c16f3;
+  font-weight: bold;
+}
